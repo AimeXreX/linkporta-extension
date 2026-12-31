@@ -6,7 +6,7 @@
 
 **One click from any video, post or song to your Telegram.**
 
-[فارسی](README.fa.md) · [Download](../../releases/latest) · [Website](https://linkporta.prosysteam.ir/extension) · [Telegram bot](https://t.me/LinkPorta_Bot) · [Privacy](PRIVACY.md)
+[فارسی](README.fa.md) · [Download](../../releases/latest) · [Website](https://linkporta.ir/extension) · [Telegram bot](https://t.me/LinkPorta_Bot) · [Privacy](PRIVACY.md)
 
 </div>
 
@@ -18,6 +18,7 @@ LinkPorta adds a **“Send to Telegram”** button to YouTube, Instagram, TikTok
 - **Right-click** any link or page on *any* website → “Send to Telegram”
 - **Popup:** send the current page, see recent sends and their status, settings
 - **Optional “all websites” mode:** the button on 1,000+ more video and audio sites; asks for permission only when you turn it on
+- **Class recordings:** save recorded BigBlueButton classes (Moodle/Sima) as MP4, built entirely in your browser, and optionally send them to Telegram
 - Telegram login (no password), dark/light theme, Persian RTL interface
 - Works on Chrome, Edge, Brave, Opera and any Chromium browser
 
@@ -43,7 +44,7 @@ Link detection runs **entirely inside your browser**. No browsing history, page 
 | `storage` | your login key and settings, stored locally |
 | `contextMenus` | the right-click “Send to Telegram” item |
 | `activeTab`, `scripting` | show the button on the page you are viewing |
-| `linkporta.prosysteam.ir` | send the link you clicked to the LinkPorta bot |
+| `linkporta.ir` | send the link you clicked to the LinkPorta bot |
 | `<all_urls>` *(optional)* | only if you turn on “all websites” in the popup |
 
 ## Support & security
